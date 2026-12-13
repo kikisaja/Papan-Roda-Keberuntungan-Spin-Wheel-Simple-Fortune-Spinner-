@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Fortune Spinner 🎡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 171</span>
+            <h1>🎡 FORTUNE SPINNER</h1>
+            <p>Putar rodanya dan tentukan pilihan acak atau petugas piket hari ini!</p>
+        </header>
+
+        <!-- Arena Roda Putar -->
+        <div class="spinner-arena">
+            <!-- Jarum Penunjuk di Atas -->
+            <div class="spinner-pointer"></div>
+
+            <!-- Lingkaran Roda (Canvas / Elemen CSS) -->
+            <div class="wheel" id="wheel">
+                <div class="wheel-slice slice-1"><span>RPL 1</span></div>
+                <div class="wheel-slice slice-2"><span>RPL 2</span></div>
+                <div class="wheel-slice slice-3"><span>TKJ 1</span></div>
+                <div class="wheel-slice slice-4"><span>TKJ 2</span></div>
+                <div class="wheel-slice slice-5"><span>Multimedia</span></div>
+                <div class="wheel-slice slice-6"><span>Animasi</span></div>
+            </div>
+
+            <!-- Tombol Putar di Tengah Roda -->
+            <button type="button" id="btn-spin" class="btn-spin">SPIN</button>
+        </div>
+
+        <!-- Kotak Hasil Pemenang -->
+        <div class="result-box" id="result-box">
+            <span>Pemenang Terpilih:</span>
+            <strong id="winner-text">Siap untuk memutar? ✨</strong>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
